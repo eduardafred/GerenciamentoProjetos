@@ -1,0 +1,13 @@
+# Registro de Lições Aprendidas — Projeto de TCC
+
+**Projeto:** Utilização de Blockchain em Sistemas de Compartilhamento de Dados na Saúde  
+**Gerente do Projeto:** Eduarda Frederico  
+**Data de Consolidação:** *07/12/2026*
+
+| # | Área | O que aconteceu | Impacto no projeto | O que fazer no próximo projeto |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | Custo / Tempo | Subestimação de 33,3% nas horas para configurar 5 nós Hyperledger Besu + EthSigner + Docker em máquina com 8 GB de RAM (76 h reais vs. 57 h PERT). | Atraso de 14 dias no marco M2, consumindo a folga do cronograma e elevando o custo real no Mês 3. | Realizar uma prova de conceito (*spike*) técnica de 1 semana no hardware-alvo antes de consolidar as estimativas PERT de tecnologias ainda não dominadas. |
+| **2** | Escopo / Mudanças | Aprovação formal da mudança M01 (manter chaves assimétricas em arquivo local em vez de registro *on-chain*) no Mês 3. | Economizou 8 horas no pacote 1.4, recuperou 7 dias no cronograma e garantiu a entrega da defesa no prazo sem estourar o orçamento total. | Definir critérios explícitos de Produto Mínimo Viável (MVP) e fronteiras de corte de escopo já na elaboração do TAP. |
+| **3** | Qualidade | Expansão não planejada da suíte de testes do *Smart Contract* de 25 para 60 casos automatizados no Hardhat (*gold plating* — M02). | Adicionou 4 horas (R$ 100,00) ao pacote 1.3 sem aprovação prévia, embora tenha garantido zero bugs críticos na defesa. | Estabelecer metas quantitativas claras de cobertura de testes no Plano de Qualidade e validar alterações com o patrocinador antes de implementá-las. |
+| **4** | Riscos | O risco de reversão por força bruta caso o *hash* identificador do paciente use dado de baixa entropia (ex.: CPF isolado) não foi mapeado no registro inicial. | Gerou apontamento específico da banca e exigiu 16 horas de retrabalho teórico/arquitetural no pacote 1.6. | Executar uma sessão formal de modelagem de ameaças (*threat modeling*) vinculada à LGPD ainda na fase de arquitetura de sistemas com dados sensíveis. |
+| **5** | Comunicação | Termos específicos da área (como portas RPC e taxas de gás) foram inseridos no artigo sem definição prévia na primeira ocorrência. | Apontamento pela banca sobre lacunas de clareza para leitores externos à área de *blockchain*. | Aplicar um *checklist* de revisão terminológica e leitura crítica por terceiros antes de submeter versões para avaliação ou entrega ao patrocinador. |
